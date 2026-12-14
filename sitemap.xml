@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jgoehle.com/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://jgoehle.com/about</loc>
@@ -27,5 +27,9 @@
   <url>
     <loc>https://jgoehle.com/asc-regulation</loc>
     <lastmod>2026-11-22</lastmod>
+  </url>
+  <url>
+    <loc>https://jgoehle.com/asc-administrator-desk-reference</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>

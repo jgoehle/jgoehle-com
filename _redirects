@@ -2,6 +2,7 @@
 # The ! forces the rule to win over the on-disk file of the same name.
 
 /about.html    /about    301!
+/asc-administrator-desk-reference.html    /asc-administrator-desk-reference    301!
 /asc-governance.html    /asc-governance    301!
 /contact.html    /contact    301!
 /index.html    /    301!
