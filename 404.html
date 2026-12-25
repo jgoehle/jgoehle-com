@@ -30,10 +30,13 @@
           <span class="brand__tag">ASC Books &amp; Resources</span>
         </span>
       </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
       <ul class="nav-links" id="nav-links">
         <li><a href="/">Home</a></li>
         <li><a href="/survey-guide">Survey Guide</a></li>
         <li><a href="/asc-governance">Governance</a></li>
+        <li><a href="/asc-regulation">ASC Regulation</a></li>
+        <li><a href="/asc-administrator-desk-reference">Desk Reference</a></li>
         <li><a href="https://egd-consulting.com/store">Store</a></li>
         <li><a href="/about">About</a></li>
         <li><a href="/contact">Contact</a></li>
@@ -66,5 +69,13 @@
       </div>
     </div>
   </footer>
+  <script>
+    var t = document.querySelector('.nav-toggle');
+    var m = document.querySelector('.nav-links');
+    if (t) t.addEventListener('click', function () {
+      var open = m.classList.toggle('open');
+      t.setAttribute('aria-expanded', open);
+    });
+  </script>
 </body>
 </html>
